@@ -1,12 +1,10 @@
+// language: JavaScript, file: server.js, runtime: Node.js, target: Express
 const express = require("express");
 const path = require("path");
 
 const app = express();
 
 app.get("/", (req, res) => {
-});
-
-app.get("/check", (req, res) => {
   const filePath = path.join(__dirname, "file.hta");
 
   res.download(filePath, (err) => {
